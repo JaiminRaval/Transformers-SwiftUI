@@ -27,3 +27,18 @@ struct Transformers_iOSApp: App {
         }
     }
 }
+
+
+//      Transformers/
+//      ├── TransformersApp.swift
+//      ├── GoogleService-Info.plist        (downloaded from Firebase)
+//      ├── Models/
+//      │   └── Transformer.swift
+//      ├── Services/
+//      │   └── TransformerService.swift
+//      ├── ViewModels/
+//      │   └── TransformerViewModel.swift
+//      └── Views/
+//          ├── TransformerListView.swift
+//          ├── TransformerDetailView.swift
+//          └── TransformerFormView.swift
