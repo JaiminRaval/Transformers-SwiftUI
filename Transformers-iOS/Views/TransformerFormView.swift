@@ -65,3 +65,7 @@ struct TransformerFormView: View {
         }
     }
 }
+
+#Preview("New") {
+    TransformerFormView(viewModel: TransformerViewModel(), transformer:Transformer.sample)
+}

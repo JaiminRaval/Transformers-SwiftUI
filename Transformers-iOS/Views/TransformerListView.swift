@@ -55,3 +55,7 @@ struct TransformerListView: View {
         }
     }
 }
+
+#Preview {
+    TransformerListView()
+}

@@ -40,3 +40,7 @@ struct TransformerDetailView: View {
         }
     }
 }
+
+#Preview {
+    TransformerDetailView(viewModel: TransformerViewModel(), id: Transformer.sample.id)
+}
